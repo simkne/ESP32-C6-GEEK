@@ -1,0 +1,6 @@
+# Name,   Type, SubType, Offset,   Size,      Flags
+# Factory > 1 MB (Wi-Fi + LVGL). Must fit in *configured* flash (see platformio.ini).
+# 0x00600000 = 6 MB — fits 8 MB or 16 MB modules; do not use 12 MB factory on an 8 MB config.
+nvs,      data, nvs,     0x9000,   0x6000,
+phy_init, data, phy,     0xf000,   0x1000,
+factory,  app,  factory, 0x10000,  0x00600000,

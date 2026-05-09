@@ -1,0 +1,6 @@
+dependencies:
+  idf: '>=5.4'
+  espressif/esp_lvgl_port: ^2.6.0
+  # Exact 8.4.0 avoids accidental semver upgrades; pre-hook still patches missing lv_conf_internal.h.
+  lvgl/lvgl: "8.4.0"
+  espressif/button: ^4.1.5
